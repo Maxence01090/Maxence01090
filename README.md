@@ -98,7 +98,7 @@ I've published Minecraft projects on Modrinth. Feel free to check out my work:
 <!-- TODO-IST:START -->
 # 📊 My Todoist Stats  
 
-🏆 5,178.0 Karma Points  
+🏆 5,182.0 Karma Points  
 ✅ Completed 157 tasks so far  
 
 <!-- TODO-IST:END -->
